@@ -1,0 +1,49 @@
+/* Services Admin Styles */
+
+.service-meta-box,
+.service-pricing-box {
+	padding: 10px;
+	background-color: #f9f9f9;
+	border-radius: 4px;
+}
+
+.service-meta-box p,
+.service-pricing-box p {
+	margin-bottom: 15px;
+}
+
+.service-meta-box label,
+.service-pricing-box label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 5px;
+	color: #333;
+}
+
+.service-meta-box textarea,
+.service-pricing-box input[type="number"],
+.service-pricing-box input[type="checkbox"] {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	font-size: 14px;
+}
+
+.service-meta-box textarea:focus,
+.service-pricing-box input[type="number"]:focus {
+	border-color: #0073aa;
+	box-shadow: 0 0 5px rgba(0, 115, 170, 0.3);
+	outline: none;
+}
+
+.service-pricing-box small {
+	color: #666;
+	display: block;
+	margin-top: 5px;
+}
+
+#discounted_price_field {
+	background-color: #fff;
+	padding: 10px;
+	border-left: 4px solid #f39c12;
+	border-radius: 3px;
+}
